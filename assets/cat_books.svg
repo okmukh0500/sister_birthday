@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 430" role="img" aria-label="Fluffy cat napping on illustrated books with leaves">
+<defs>
+ <linearGradient id="bookgreen" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#90a286"/><stop offset="1" stop-color="#657b61"/></linearGradient>
+ <linearGradient id="fur" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff2d9"/><stop offset="1" stop-color="#d9b48e"/></linearGradient>
+</defs>
+<!-- botanical twigs -->
+<path d="M43 330 Q95 280 103 212 Q108 174 91 139 M561 348 Q511 290 522 225" fill="none" stroke="#879b7a" stroke-width="5" stroke-linecap="round"/>
+<g fill="#a9bd9c"><ellipse cx="76" cy="279" rx="27" ry="11" transform="rotate(-30 76 279)"/><ellipse cx="101" cy="238" rx="28" ry="11" transform="rotate(22 101 238)"/><ellipse cx="87" cy="185" rx="25" ry="10" transform="rotate(-32 87 185)"/><ellipse cx="537" cy="295" rx="29" ry="12" transform="rotate(32 537 295)"/><ellipse cx="521" cy="248" rx="27" ry="11" transform="rotate(-28 521 248)"/></g>
+<!-- book stack -->
+<g stroke-linejoin="round" stroke-width="4">
+ <path d="M105 328 L462 328 L485 374 L126 374 Q111 359 105 328Z" fill="#d1af77" stroke="#a7895b"/><path d="M128 342 H462" stroke="#f5e5c5" stroke-width="7"/>
+ <path d="M87 277 L475 277 L463 325 L100 325 Q91 308 87 277Z" fill="#b9787d" stroke="#995e68"/><path d="M110 292 H462" stroke="#f0d8cf" stroke-width="6"/>
+ <path d="M121 230 L477 230 L465 275 L130 275 Q120 259 121 230Z" fill="url(#bookgreen)" stroke="#536c55"/><path d="M146 245 H452" stroke="#dbe2cc" stroke-width="5"/>
+</g>
+<!-- cat body -->
+<path d="M174 243 Q177 201 217 184 Q257 164 302 186 Q342 202 356 239 Q367 278 330 291 Q282 307 210 291 Q176 282 174 243Z" fill="url(#fur)" stroke="#b89a79" stroke-width="4"/>
+<!-- ginger patches -->
+<path d="M210 202 Q239 179 268 198 Q287 218 275 244 Q245 260 218 238Z" fill="#d99c6c" opacity=".9"/><path d="M291 194 Q324 202 332 231 Q323 250 301 250 Q281 226 291 194Z" fill="#d99c6c" opacity=".85"/>
+<!-- head / ears -->
+<path d="M210 188 L203 142 Q222 151 239 170 Q265 152 286 170 L307 139 L313 192 Q330 220 310 244 Q283 266 242 252 Q209 239 210 188Z" fill="url(#fur)" stroke="#b89a79" stroke-width="4"/>
+<path d="M210 158 L222 179 L208 188Z M293 170 L306 151 L304 189Z" fill="#d98d8a"/>
+<!-- face -->
+<path d="M237 208 Q245 201 253 208 M280 208 Q288 201 296 208" stroke="#6e5b4b" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M261 219 Q269 214 275 220 Q269 229 263 223Z" fill="#c97d7c"/>
+<path d="M268 225 Q264 235 255 232 M268 225 Q276 235 284 231" stroke="#8f7563" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<g stroke="#a58b75" stroke-width="2" stroke-linecap="round"><path d="M249 224 L220 220 M250 230 L219 235 M286 224 L313 219 M286 230 L315 235"/></g>
+<!-- paws --> <ellipse cx="223" cy="280" rx="27" ry="13" fill="#fff2dc" stroke="#c5a98a" stroke-width="3"/><ellipse cx="290" cy="282" rx="28" ry="13" fill="#fff2dc" stroke="#c5a98a" stroke-width="3"/>
+<!-- tiny flowers -->
+<g transform="translate(497 150)"><g fill="#d98f9b"><ellipse cx="0" cy="-11" rx="7" ry="12"/><ellipse cx="11" cy="0" rx="7" ry="12" transform="rotate(90 11 0)"/><ellipse cx="0" cy="11" rx="7" ry="12"/><ellipse cx="-11" cy="0" rx="7" ry="12" transform="rotate(90 -11 0)"/></g><circle r="5" fill="#d7ae69"/></g>
+</svg>

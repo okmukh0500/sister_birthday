@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 450" role="img" aria-label="Watercolor-inspired cockatiel carrying a letter">
+<defs>
+ <linearGradient id="feather" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7e5a2"/><stop offset="1" stop-color="#d6b768"/></linearGradient>
+ <linearGradient id="grey" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#aeb7b4"/><stop offset="1" stop-color="#697c7c"/></linearGradient>
+ <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffaf0"/><stop offset="1" stop-color="#ead8b8"/></linearGradient>
+</defs>
+<!-- light botanical grounding -->
+<path d="M48 372 Q130 340 158 270 Q179 224 166 174" fill="none" stroke="#829578" stroke-width="5" stroke-linecap="round"/>
+<g fill="#a8b99b"><ellipse cx="94" cy="317" rx="30" ry="12" transform="rotate(-28 94 317)"/><ellipse cx="135" cy="271" rx="27" ry="11" transform="rotate(25 135 271)"/><ellipse cx="158" cy="220" rx="25" ry="10" transform="rotate(-30 158 220)"/></g>
+<g transform="translate(80 36)">
+ <!-- tail --> <path d="M237 302 Q293 352 341 390 Q325 337 299 281Z" fill="#788b8d" stroke="#5f7173" stroke-width="4"/>
+ <path d="M250 304 Q288 352 318 370" fill="none" stroke="#d5d6cb" stroke-width="4"/>
+ <!-- body --> <path d="M169 189 Q184 144 230 150 Q284 156 300 213 Q316 270 281 306 Q247 339 193 319 Q140 300 140 254 Q140 217 169 189Z" fill="url(#grey)" stroke="#637779" stroke-width="4"/>
+ <!-- wing --> <path d="M174 213 Q215 196 257 226 Q276 244 265 275 Q242 308 193 295 Q163 282 158 255Z" fill="#d8d7c8" stroke="#78898a" stroke-width="3"/>
+ <path d="M177 237 Q211 230 246 252 M173 254 Q207 249 237 270 M182 273 Q209 268 227 284" stroke="#98a3a0" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <!-- head --> <path d="M170 160 Q147 112 171 78 Q196 48 229 67 Q263 82 265 119 Q270 156 241 180 Q205 196 170 160Z" fill="url(#feather)" stroke="#b79a57" stroke-width="4"/>
+ <!-- crest --> <path d="M185 85 Q171 38 151 11 Q185 27 202 68 Q204 31 221 0 Q231 47 219 76 Q243 49 261 42 Q249 82 228 100Z" fill="#f4d56e" stroke="#c9a74c" stroke-width="3" stroke-linejoin="round"/>
+ <!-- cheek --> <ellipse cx="220" cy="129" rx="18" ry="22" fill="#e58a6e"/>
+ <!-- eye and beak --> <circle cx="238" cy="99" r="7" fill="#443d35"/><circle cx="240" cy="97" r="2" fill="#fffaf0"/>
+ <path d="M254 111 Q281 113 269 135 Q261 147 250 132Z" fill="#e3c6a0" stroke="#9c7a5d" stroke-width="3"/>
+ <!-- feet --> <path d="M191 316 l-2 17 m0 -4 l-13 6 m13 -6 l11 8 M245 319 l3 15 m0 -4 l-12 7 m12 -7 l12 7" stroke="#ba8d67" stroke-width="5" fill="none" stroke-linecap="round"/>
+</g>
+<!-- letter held gently in foreground -->
+<g transform="translate(310 259) rotate(-7)">
+ <rect x="0" y="0" width="205" height="135" rx="10" fill="url(#paper)" stroke="#c2a77b" stroke-width="3"/>
+ <path d="M4 9 L102 81 L201 8" fill="none" stroke="#cfb68d" stroke-width="3"/>
+ <path d="M4 128 L75 67 M201 128 L127 67" fill="none" stroke="#d6c09b" stroke-width="2"/>
+ <circle cx="103" cy="78" r="18" fill="#c98283" stroke="#a7626d" stroke-width="3"/>
+ <path d="M103 86 C78 71 93 59 103 70 C114 58 128 72 103 86Z" fill="#fff0df"/>
+</g>
+<g fill="#d98e98"><circle cx="515" cy="85" r="8"/><circle cx="540" cy="103" r="6"/><circle cx="500" cy="111" r="5"/></g>
+<g fill="#fff3d9" stroke="#d9b79a" stroke-width="2"><circle cx="514" cy="85" r="3"/><circle cx="540" cy="103" r="2.5"/></g>
+</svg>
